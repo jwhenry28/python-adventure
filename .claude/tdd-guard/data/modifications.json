@@ -1,11 +1,11 @@
 {
-  "session_id": "936387eb-a5b1-4f9f-9d7f-dabc578c260c",
-  "transcript_path": "/Users/josephhenry/.claude/projects/-Users-josephhenry-ChariotEngineering-ClaudeCodeTesting-text-adventure/936387eb-a5b1-4f9f-9d7f-dabc578c260c.jsonl",
+  "session_id": "4d8dd262-6c70-48b0-9c7d-c30e8258e436",
+  "transcript_path": "/Users/josephhenry/.claude/projects/-Users-josephhenry-ChariotEngineering-ClaudeCodeTesting-text-adventure-worktrees-main/4d8dd262-6c70-48b0-9c7d-c30e8258e436.jsonl",
   "hook_event_name": "PreToolUse",
   "tool_name": "Edit",
   "tool_input": {
-    "file_path": "/Users/josephhenry/ChariotEngineering/ClaudeCodeTesting/text-adventure/text_adventure/game.py",
-    "old_string": "        # Use new grammar system for other commands\n        parsed_command = parse_command_structure(user_input)\n        if parsed_command:\n            result = execute_command(parsed_command, game_state)\n            if result:\n                game_output(result, destination=output_dest)\n        else:\n            game_output(\"(response not implemented)\", destination=output_dest)",
-    "new_string": "        # Use new grammar system for other commands\n        parsed_command = parse_command_structure(user_input)\n        if parsed_command:\n            result = execute_command(parsed_command, game_state)\n            if result:\n                # If it's an unknown command from the handler registry, use old message for backward compatibility\n                if \"don't understand\" in result:\n                    game_output(\"(response not implemented)\", destination=output_dest)\n                else:\n                    game_output(result, destination=output_dest)\n        else:\n            game_output(\"(response not implemented)\", destination=output_dest)"
+    "file_path": "/Users/josephhenry/ChariotEngineering/ClaudeCodeTesting/text-adventure-worktrees/main/worktree.sh",
+    "old_string": "#!/bin/bash\n\n",
+    "new_string": "#!/bin/bash\n\nif [ -z \"$1\" ]; then\n    echo \"Usage: $0 <branch-name>\"\n    exit 1\nfi\n\nBRANCH_NAME=\"$1\"\n\n# Create new git branch\ngit checkout -b \"$BRANCH_NAME\"\n\nif [ $? -eq 0 ]; then\n    # If branch creation was successful, create worktree\n    git worktree add \"../$BRANCH_NAME\" \"$BRANCH_NAME\"\nelse\n    echo \"Failed to create branch '$BRANCH_NAME'\"\n    exit 1\nfi"
   }
 }
