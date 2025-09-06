@@ -8,7 +8,7 @@ fi
 BRANCH_NAME="$1"
 
 # Create new git branch
-git checkout -b "$BRANCH_NAME"
+git branch "$BRANCH_NAME"
 
 if [ $? -eq 0 ]; then
     # If branch creation was successful, create worktree
