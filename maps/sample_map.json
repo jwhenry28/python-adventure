@@ -1,0 +1,56 @@
+{
+  "Starting Area": {
+    "description": "You are in a comfortable starting area with paths leading in multiple directions.",
+    "connections": {
+      "north": "Forest",
+      "south": "Village",
+      "east": "River"
+    }
+  },
+  "Forest": {
+    "description": "A dense, mysterious forest surrounds you. Tall trees block out much of the sunlight.",
+    "connections": {
+      "south": "Starting Area",
+      "west": "Cave",
+      "north": "Mountain"
+    }
+  },
+  "Village": {
+    "description": "A small, peaceful village with friendly inhabitants and cozy cottages.",
+    "connections": {
+      "north": "Starting Area",
+      "east": "Market"
+    }
+  },
+  "River": {
+    "description": "A clear, flowing river cuts through the landscape. You can hear the gentle sound of water.",
+    "connections": {
+      "west": "Starting Area",
+      "north": "Bridge"
+    }
+  },
+  "Cave": {
+    "description": "A dark, echoing cave. Strange sounds can be heard from deeper within.",
+    "connections": {
+      "east": "Forest"
+    }
+  },
+  "Mountain": {
+    "description": "You stand at the base of a towering mountain. The peak is shrouded in clouds.",
+    "connections": {
+      "south": "Forest"
+    }
+  },
+  "Market": {
+    "description": "A bustling marketplace filled with merchants selling various goods.",
+    "connections": {
+      "west": "Village"
+    }
+  },
+  "Bridge": {
+    "description": "An old stone bridge spans across the river. It creaks slightly as you cross.",
+    "connections": {
+      "south": "River"
+    }
+  }
+}

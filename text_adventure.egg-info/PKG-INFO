@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: text-adventure
+Version: 0.1.0
+Summary: A simple text adventure game
+Author-email: Your Name <your.email@example.com>
+License: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+# Text Adventure
+
+A simple text adventure game in Python.
+
+## Installation
+
+```bash
+pip install .
+```
+
+## Usage
+
+Run the game:
+```bash
+text-adventure
+```
+
+Or as a Python module:
+```bash
+python -m text_adventure.main
+```

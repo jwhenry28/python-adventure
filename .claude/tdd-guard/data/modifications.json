@@ -1,0 +1,11 @@
+{
+  "session_id": "936387eb-a5b1-4f9f-9d7f-dabc578c260c",
+  "transcript_path": "/Users/josephhenry/.claude/projects/-Users-josephhenry-ChariotEngineering-ClaudeCodeTesting-text-adventure/936387eb-a5b1-4f9f-9d7f-dabc578c260c.jsonl",
+  "hook_event_name": "PreToolUse",
+  "tool_name": "Edit",
+  "tool_input": {
+    "file_path": "/Users/josephhenry/ChariotEngineering/ClaudeCodeTesting/text-adventure/text_adventure/tests/test_grammar.py",
+    "old_string": "def test_parse_command_structure_simple_verb():\n    from text_adventure.grammar.parser import parse_command_structure\n    \n    result = parse_command_structure(\"go north\")\n    assert result['prsa'] == 'go'\n    assert result['prso'] == 'north'\n    assert result['prsi'] is None",
+    "new_string": "def test_parse_command_structure_simple_verb():\n    from text_adventure.grammar.parser import parse_command_structure\n    \n    result = parse_command_structure(\"go north\")\n    assert result['prsa'] == 'go'\n    assert result['prso'] == 'north'\n    assert result['prsi'] is None\n\n\ndef test_parse_command_structure_different_verb():\n    from text_adventure.grammar.parser import parse_command_structure\n    \n    result = parse_command_structure(\"use torch\")\n    assert result['prsa'] == 'use'\n    assert result['prso'] == 'torch'\n    assert result['prsi'] is None"
+  }
+}

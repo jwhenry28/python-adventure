@@ -1,0 +1,14 @@
+{
+  "testModules": [
+    {
+      "moduleId": "text_adventure/tests/test_grammar.py",
+      "tests": [
+        {
+          "name": "test_parse_command_structure_simple_verb",
+          "fullName": "text_adventure/tests/test_grammar.py::test_parse_command_structure_simple_verb",
+          "state": "passed"
+        }
+      ]
+    }
+  ]
+}

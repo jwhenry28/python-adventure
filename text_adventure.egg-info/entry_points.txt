@@ -1,0 +1,2 @@
+[console_scripts]
+farm = text_adventure.main:main
