@@ -14,10 +14,10 @@ def game_input(prompt="", source=None):
 
 def game_output(text, destination=None, end="\n", world=None):
     if world is None:
-        from text_adventure.world import get_world_instance
+        from world import get_world_instance
         world = get_world_instance()
     
-    location_text = f"[{world.get_current_area()}] {text}"
+    location_text = f"[{world.get_current_area()}] Score: {world.player.score} | {text}"
     
     if destination is None:
         print(location_text, end=end)

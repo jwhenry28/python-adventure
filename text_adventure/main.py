@@ -1,6 +1,6 @@
 """Main entry point for the text adventure game."""
 
-from text_adventure.game import game_loop
+from game import game_loop
 
 
 def main():

@@ -1,11 +1,13 @@
 """World model for the text adventure game."""
 
-from text_adventure.map import Map
+from map import Map
+from entity import get_player_instance
 
 
 class World:
     def __init__(self, current_area="Starting Area"):
         self._current_area = current_area
+        self.player = get_player_instance()
     
     def get_current_area(self):
         return self._current_area

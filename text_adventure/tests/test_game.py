@@ -6,12 +6,12 @@ from io import StringIO
 
 
 def test_game_loop_exists():
-    from text_adventure.game import game_loop
+    from game import game_loop
     assert callable(game_loop)
 
 
 def test_game_loop_responds_to_input():
-    from text_adventure.game import game_loop
+    from game import game_loop
     
     input_source = StringIO("test command\nquit\n")
     output_dest = StringIO()
@@ -23,7 +23,7 @@ def test_game_loop_responds_to_input():
 
 
 def test_game_loop_continues_until_quit():
-    from text_adventure.game import game_loop
+    from game import game_loop
     
     input_source = StringIO("first\nsecond\nthird\nquit\n")
     output_dest = StringIO()
@@ -35,7 +35,7 @@ def test_game_loop_continues_until_quit():
 
 
 def test_game_loop_handles_exit_command():
-    from text_adventure.game import game_loop
+    from game import game_loop
     
     input_source = StringIO("exit\n")
     output_dest = StringIO()
