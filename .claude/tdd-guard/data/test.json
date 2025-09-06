@@ -4,8 +4,103 @@
       "moduleId": "text_adventure/tests/test_grammar.py",
       "tests": [
         {
+          "name": "test_parse_command_returns_exit_handler_for_exit",
+          "fullName": "text_adventure/tests/test_grammar.py::test_parse_command_returns_exit_handler_for_exit",
+          "state": "passed"
+        },
+        {
+          "name": "test_exit_handler_terminates_program",
+          "fullName": "text_adventure/tests/test_grammar.py::test_exit_handler_terminates_program",
+          "state": "passed"
+        },
+        {
+          "name": "test_parse_command_handles_case_and_whitespace",
+          "fullName": "text_adventure/tests/test_grammar.py::test_parse_command_handles_case_and_whitespace",
+          "state": "passed"
+        },
+        {
+          "name": "test_parse_command_returns_none_for_unknown_command",
+          "fullName": "text_adventure/tests/test_grammar.py::test_parse_command_returns_none_for_unknown_command",
+          "state": "passed"
+        },
+        {
           "name": "test_parse_command_structure_simple_verb",
           "fullName": "text_adventure/tests/test_grammar.py::test_parse_command_structure_simple_verb",
+          "state": "passed"
+        },
+        {
+          "name": "test_parse_command_structure_different_verb",
+          "fullName": "text_adventure/tests/test_grammar.py::test_parse_command_structure_different_verb",
+          "state": "passed"
+        },
+        {
+          "name": "test_parse_command_structure_with_indirect_object",
+          "fullName": "text_adventure/tests/test_grammar.py::test_parse_command_structure_with_indirect_object",
+          "state": "passed"
+        },
+        {
+          "name": "test_parse_command_structure_synonym_mapping",
+          "fullName": "text_adventure/tests/test_grammar.py::test_parse_command_structure_synonym_mapping",
+          "state": "passed"
+        },
+        {
+          "name": "test_execute_command_calls_handler",
+          "fullName": "text_adventure/tests/test_grammar.py::test_execute_command_calls_handler",
+          "state": "passed"
+        },
+        {
+          "name": "test_execute_command_unknown_handler",
+          "fullName": "text_adventure/tests/test_grammar.py::test_execute_command_unknown_handler",
+          "state": "passed"
+        },
+        {
+          "name": "test_go_handler_import",
+          "fullName": "text_adventure/tests/test_grammar.py::test_go_handler_import",
+          "state": "passed"
+        },
+        {
+          "name": "test_talk_handler_import",
+          "fullName": "text_adventure/tests/test_grammar.py::test_talk_handler_import",
+          "state": "passed"
+        },
+        {
+          "name": "test_use_handler_import",
+          "fullName": "text_adventure/tests/test_grammar.py::test_use_handler_import",
+          "state": "passed"
+        },
+        {
+          "name": "test_execute_command_calls_talk_handler",
+          "fullName": "text_adventure/tests/test_grammar.py::test_execute_command_calls_talk_handler",
+          "state": "passed"
+        },
+        {
+          "name": "test_execute_command_calls_use_handler",
+          "fullName": "text_adventure/tests/test_grammar.py::test_execute_command_calls_use_handler",
+          "state": "passed"
+        }
+      ]
+    },
+    {
+      "moduleId": "text_adventure/tests/test_game.py",
+      "tests": [
+        {
+          "name": "test_game_loop_exists",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_exists",
+          "state": "passed"
+        },
+        {
+          "name": "test_game_loop_responds_to_input",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_responds_to_input",
+          "state": "passed"
+        },
+        {
+          "name": "test_game_loop_continues_until_quit",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_continues_until_quit",
+          "state": "passed"
+        },
+        {
+          "name": "test_game_loop_handles_exit_command",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_handles_exit_command",
           "state": "passed"
         }
       ]

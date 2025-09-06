@@ -4,8 +4,8 @@
   "hook_event_name": "PreToolUse",
   "tool_name": "Edit",
   "tool_input": {
-    "file_path": "/Users/josephhenry/ChariotEngineering/ClaudeCodeTesting/text-adventure/text_adventure/tests/test_grammar.py",
-    "old_string": "def test_parse_command_structure_simple_verb():\n    from text_adventure.grammar.parser import parse_command_structure\n    \n    result = parse_command_structure(\"go north\")\n    assert result['prsa'] == 'go'\n    assert result['prso'] == 'north'\n    assert result['prsi'] is None",
-    "new_string": "def test_parse_command_structure_simple_verb():\n    from text_adventure.grammar.parser import parse_command_structure\n    \n    result = parse_command_structure(\"go north\")\n    assert result['prsa'] == 'go'\n    assert result['prso'] == 'north'\n    assert result['prsi'] is None\n\n\ndef test_parse_command_structure_different_verb():\n    from text_adventure.grammar.parser import parse_command_structure\n    \n    result = parse_command_structure(\"use torch\")\n    assert result['prsa'] == 'use'\n    assert result['prso'] == 'torch'\n    assert result['prsi'] is None"
+    "file_path": "/Users/josephhenry/ChariotEngineering/ClaudeCodeTesting/text-adventure/text_adventure/game.py",
+    "old_string": "        # Use new grammar system for other commands\n        parsed_command = parse_command_structure(user_input)\n        if parsed_command:\n            result = execute_command(parsed_command, game_state)\n            if result:\n                game_output(result, destination=output_dest)\n        else:\n            game_output(\"(response not implemented)\", destination=output_dest)",
+    "new_string": "        # Use new grammar system for other commands\n        parsed_command = parse_command_structure(user_input)\n        if parsed_command:\n            result = execute_command(parsed_command, game_state)\n            if result:\n                # If it's an unknown command from the handler registry, use old message for backward compatibility\n                if \"don't understand\" in result:\n                    game_output(\"(response not implemented)\", destination=output_dest)\n                else:\n                    game_output(result, destination=output_dest)\n        else:\n            game_output(\"(response not implemented)\", destination=output_dest)"
   }
 }
