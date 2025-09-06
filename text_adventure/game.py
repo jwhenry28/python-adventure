@@ -1,9 +1,9 @@
 """Main game loop."""
 
-from text_adventure.io import game_input, game_output
-from text_adventure.grammar import parse_command
-from text_adventure.grammar.parser import parse_command_structure
-from text_adventure.grammar.handler_registry import execute_command
+from game_io import game_input, game_output
+from grammar import parse_command
+from grammar.parser import parse_command_structure
+from grammar.handler_registry import execute_command
 
 
 def game_loop(input_source=None, output_dest=None):

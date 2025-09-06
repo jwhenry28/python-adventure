@@ -4,14 +4,14 @@ import pytest
 
 
 def test_map_initialization():
-    from text_adventure.map import Map
+    map import Map
     
     game_map = Map()
     assert game_map.get_areas() == []
 
 
 def test_add_area():
-    from text_adventure.map import Map
+    map import Map
     
     game_map = Map()
     game_map.add_area("Forest", {"description": "A dense forest", "connections": {"north": "Cave"}})
@@ -21,7 +21,7 @@ def test_add_area():
 
 
 def test_get_area_data():
-    from text_adventure.map import Map
+    map import Map
     
     game_map = Map()
     area_data = {"description": "A dense forest", "connections": {"north": "Cave"}}
@@ -32,7 +32,7 @@ def test_get_area_data():
 
 
 def test_load_from_json():
-    from text_adventure.map import Map
+    map import Map
     import tempfile
     import json
     import os
@@ -71,7 +71,7 @@ def test_load_from_json():
 
 
 def test_save_to_json():
-    from text_adventure.map import Map
+    map import Map
     import tempfile
     import json
     import os
@@ -99,7 +99,7 @@ def test_save_to_json():
 
 
 def test_validate_valid_map():
-    from text_adventure.map import Map
+    map import Map
     
     game_map = Map()
     game_map.add_area("Forest", {"description": "A dense forest", "connections": {"north": "Cave"}})
@@ -109,7 +109,7 @@ def test_validate_valid_map():
 
 
 def test_validate_invalid_map():
-    from text_adventure.map import Map
+    map import Map
     
     game_map = Map()
     game_map.add_area("Forest", {"description": "A dense forest", "connections": {"north": "NonexistentArea"}})
@@ -118,7 +118,7 @@ def test_validate_invalid_map():
 
 
 def test_can_move():
-    from text_adventure.map import Map
+    map import Map
     
     game_map = Map()
     game_map.add_area("Forest", {"description": "A dense forest", "connections": {"north": "Cave"}})
@@ -130,7 +130,7 @@ def test_can_move():
 
 
 def test_get_destination():
-    from text_adventure.map import Map
+    map import Map
     
     game_map = Map()
     game_map.add_area("Forest", {"description": "A dense forest", "connections": {"north": "Cave"}})
@@ -142,8 +142,8 @@ def test_get_destination():
 
 
 def test_complete_mapping_system_with_sample_map():
-    from text_adventure.map import Map
-    from text_adventure.world import get_world_instance
+    map import Map
+    world import get_world_instance
     import os
     
     # Load the sample map
