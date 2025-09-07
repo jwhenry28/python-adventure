@@ -1,7 +1,7 @@
 """World model for the text adventure game."""
 
-from map import Map
-from entity import get_player_instance
+from .map import Map
+from .entity import get_player_instance
 
 
 class World:

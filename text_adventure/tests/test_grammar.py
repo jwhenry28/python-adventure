@@ -4,7 +4,7 @@ import pytest
 
 
 def test_parse_command_returns_exit_handler_for_exit():
-    grammar import parse_command
+    from text_adventure.grammar import parse_command
     
     handler = parse_command("exit")
     assert handler is not None
@@ -12,7 +12,7 @@ def test_parse_command_returns_exit_handler_for_exit():
 
 
 def test_exit_handler_terminates_program():
-    grammar import parse_command
+    from text_adventure.grammar import parse_command
     
     handler = parse_command("exit")
     
@@ -21,7 +21,7 @@ def test_exit_handler_terminates_program():
 
 
 def test_parse_command_handles_case_and_whitespace():
-    grammar import parse_command
+    from text_adventure.grammar import parse_command
     
     handler1 = parse_command("EXIT")
     handler2 = parse_command("  exit  ")
@@ -33,14 +33,14 @@ def test_parse_command_handles_case_and_whitespace():
 
 
 def test_parse_command_returns_none_for_unknown_command():
-    grammar import parse_command
+    from text_adventure.grammar import parse_command
     
     handler = parse_command("unknown")
     assert handler is None
 
 
 def test_parse_command_structure_simple_verb():
-    grammar.parser import parse_command_structure
+    from text_adventure.grammar.parser import parse_command_structure
     
     result = parse_command_structure("go north")
     assert result['prsa'] == 'go'
@@ -49,7 +49,7 @@ def test_parse_command_structure_simple_verb():
 
 
 def test_parse_command_structure_different_verb():
-    grammar.parser import parse_command_structure
+    from text_adventure.grammar.parser import parse_command_structure
     
     result = parse_command_structure("use torch")
     assert result['prsa'] == 'use'
@@ -58,7 +58,7 @@ def test_parse_command_structure_different_verb():
 
 
 def test_parse_command_structure_with_indirect_object():
-    grammar.parser import parse_command_structure
+    from text_adventure.grammar.parser import parse_command_structure
     
     result = parse_command_structure("give sword to merchant")
     assert result['prsa'] == 'give'
@@ -67,7 +67,7 @@ def test_parse_command_structure_with_indirect_object():
 
 
 def test_parse_command_structure_synonym_mapping():
-    grammar.parser import parse_command_structure
+    from text_adventure.grammar.parser import parse_command_structure
     
     result = parse_command_structure("walk north")
     assert result['prsa'] == 'go'
@@ -76,7 +76,7 @@ def test_parse_command_structure_synonym_mapping():
 
 
 def test_execute_command_calls_handler():
-    grammar.handler_registry import execute_command
+    from text_adventure.grammar.handler_registry import execute_command
     
     parsed_command = {'prsa': 'go', 'prso': 'north', 'prsi': None}
     game_state = {}
@@ -86,7 +86,7 @@ def test_execute_command_calls_handler():
 
 
 def test_execute_command_unknown_handler():
-    grammar.handler_registry import execute_command
+    from text_adventure.grammar.handler_registry import execute_command
     
     parsed_command = {'prsa': 'unknown', 'prso': 'something', 'prsi': None}
     game_state = {}
@@ -117,7 +117,7 @@ def test_use_handler_import():
 
 
 def test_execute_command_calls_talk_handler():
-    grammar.handler_registry import execute_command
+    from text_adventure.grammar.handler_registry import execute_command
     
     parsed_command = {'prsa': 'talk', 'prso': 'troll', 'prsi': None}
     game_state = {}
@@ -127,7 +127,7 @@ def test_execute_command_calls_talk_handler():
 
 
 def test_execute_command_calls_use_handler():
-    grammar.handler_registry import execute_command
+    from text_adventure.grammar.handler_registry import execute_command
     
     parsed_command = {'prsa': 'use', 'prso': 'torch', 'prsi': None}
     game_state = {}

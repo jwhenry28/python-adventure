@@ -1,6 +1,6 @@
 """Modern terminal UI package for text adventure game."""
 
-from .terminal_ui import TerminalUI
-from .components import Header, Content, Input, History
+from text_adventure.ui.terminal_ui import TerminalUI
+from text_adventure.ui.components import Header, Content, Input, History
 
 __all__ = ['TerminalUI', 'Header', 'Content', 'Input', 'History']

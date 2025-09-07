@@ -6,19 +6,19 @@ import pytest
 
 # Test that game_input is defined
 def test_game_input_exists():
-    from game_io import game_input
+    from text_adventure.game_io import game_input
     assert callable(game_input)
 
 
 # Test that game_output is defined
 def test_game_output_exists():
-    from game_io import game_output
+    from text_adventure.game_io import game_output
     assert callable(game_output)
 
 
 # Test game_input with default stdin
 def test_game_input_default():
-    from game_io import game_input
+    from text_adventure.game_io import game_input
     from unittest.mock import patch
     
     with patch('builtins.input', return_value='test input'):
@@ -28,7 +28,7 @@ def test_game_input_default():
 
 # Test game_input with string source
 def test_game_input_with_string_source():
-    from game_io import game_input
+    from text_adventure.game_io import game_input
     
     result = game_input("Enter: ", source="test string")
     assert result == "test string"
@@ -36,7 +36,7 @@ def test_game_input_with_string_source():
 
 # Test game_input with file-like object
 def test_game_input_with_file_source():
-    from game_io import game_input
+    from text_adventure.game_io import game_input
     
     mock_file = StringIO("line from file\nanother line")
     result = game_input("Enter: ", source=mock_file)
@@ -45,7 +45,7 @@ def test_game_input_with_file_source():
 
 # Test game_output with default stdout
 def test_game_output_default(capsys):
-    from game_io import game_output
+    from text_adventure.game_io import game_output
     
     game_output("test output")
     captured = capsys.readouterr()
@@ -55,7 +55,7 @@ def test_game_output_default(capsys):
 
 # Test game_output with alternative destination
 def test_game_output_with_destination():
-    from game_io import game_output
+    from text_adventure.game_io import game_output
     
     mock_file = StringIO()
     game_output("test output", destination=mock_file)
@@ -66,7 +66,7 @@ def test_game_output_with_destination():
 
 # Test game_output with custom end parameter
 def test_game_output_with_custom_end():
-    from game_io import game_output
+    from text_adventure.game_io import game_output
     
     mock_file = StringIO()
     game_output("test", destination=mock_file, end="")
@@ -78,8 +78,8 @@ def test_game_output_with_custom_end():
 
 
 def test_game_output_with_world():
-    from game_io import game_output
-    from world import World
+    from text_adventure.game_io import game_output
+    from text_adventure.world import World
     
     world = World("Forest")
     mock_file = StringIO()
@@ -90,8 +90,8 @@ def test_game_output_with_world():
 
 
 def test_game_output_automatically_includes_world():
-    from game_io import game_output
-    from world import get_world_instance
+    from text_adventure.game_io import game_output
+    from text_adventure.world import get_world_instance
     
     world = get_world_instance()
     world.set_current_area("Cave")

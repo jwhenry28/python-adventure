@@ -1,41 +1,36 @@
 {
   "testModules": [
     {
-      "moduleId": "text_adventure/tests/test_ui.py",
+      "moduleId": "text_adventure/tests/test_game.py",
       "tests": [
         {
-          "name": "test_history_entry_creation",
-          "fullName": "text_adventure/tests/test_ui.py::TestHistoryEntry::test_history_entry_creation",
+          "name": "test_game_loop_exists",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_exists",
           "state": "passed"
         },
         {
-          "name": "test_enhanced_io_creation",
-          "fullName": "text_adventure/tests/test_ui.py::TestEnhancedGameIO::test_enhanced_io_creation",
+          "name": "test_game_loop_responds_to_input",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_responds_to_input",
           "state": "passed"
         },
         {
-          "name": "test_output_fallback_mode",
-          "fullName": "text_adventure/tests/test_ui.py::TestEnhancedGameIO::test_output_fallback_mode",
+          "name": "test_game_loop_continues_until_quit",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_continues_until_quit",
           "state": "passed"
         },
         {
-          "name": "test_input_fallback_with_string_source",
-          "fullName": "text_adventure/tests/test_ui.py::TestEnhancedGameIO::test_input_fallback_with_string_source",
+          "name": "test_game_loop_handles_exit_command",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_handles_exit_command",
           "state": "passed"
         },
         {
-          "name": "test_history_entry_counting",
-          "fullName": "text_adventure/tests/test_ui.py::TestComponents::test_history_entry_counting",
+          "name": "test_game_loop_supports_ui_parameter",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_supports_ui_parameter",
           "state": "passed"
         },
         {
-          "name": "test_ui_package_imports",
-          "fullName": "text_adventure/tests/test_ui.py::test_ui_package_imports",
-          "state": "passed"
-        },
-        {
-          "name": "test_enhanced_game_import",
-          "fullName": "text_adventure/tests/test_ui.py::test_enhanced_game_import",
+          "name": "test_game_loop_delegates_to_enhanced_ui",
+          "fullName": "text_adventure/tests/test_game.py::test_game_loop_delegates_to_enhanced_ui",
           "state": "passed"
         }
       ]

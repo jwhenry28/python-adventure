@@ -14,7 +14,7 @@ def game_input(prompt="", source=None):
 
 def game_output(text, destination=None, end="\n", world=None):
     if world is None:
-        from world import get_world_instance
+        from .world import get_world_instance
         world = get_world_instance()
     
     location_text = f"[{world.get_current_area()}] Score: {world.player.score} | {text}"

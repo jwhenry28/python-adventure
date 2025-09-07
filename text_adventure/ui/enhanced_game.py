@@ -1,9 +1,9 @@
 """Enhanced game loop that supports both UI and traditional modes."""
 
-from text_adventure.grammar import parse_command
-from text_adventure.grammar.parser import parse_command_structure
-from text_adventure.grammar.handler_registry import execute_command
-from text_adventure.world import get_world_instance
+from ..grammar import parse_command
+from ..grammar.parser import parse_command_structure
+from ..grammar.handler_registry import execute_command
+from ..world import get_world_instance
 from .enhanced_io import get_enhanced_io
 
 

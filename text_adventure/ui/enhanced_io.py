@@ -38,7 +38,7 @@ class EnhancedGameIO:
         if world is None:
             world = self.current_world
             if world is None:
-                from text_adventure.world import get_world_instance
+                from ..world import get_world_instance
                 world = get_world_instance()
         
         # Update UI with current world state
